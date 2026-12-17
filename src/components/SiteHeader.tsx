@@ -49,7 +49,7 @@ export function SiteHeader() {
             <span className="hidden text-[10px] font-semibold uppercase tracking-wide text-muted-foreground sm:block">Guru Nanak Institute of Management Studies</span>
           </span>
         </Link>
-        <nav className="ml-4 hidden items-center gap-1 xl:flex">{links}</nav>
+        <nav className="ml-4 hidden items-center gap-1 lg:flex">{links}</nav>
         <div className="ml-auto flex items-center gap-2">
           {user && <NotificationBell userId={user.id} />}
           {user && (
@@ -57,20 +57,20 @@ export function SiteHeader() {
               <UserRound className="h-5 w-5" />
             </Link>
           )}
-          <div className="hidden xl:block">
+          <div className="hidden lg:block">
             {user ? (
               <Button variant="outline" size="sm" onClick={signOut}>Sign out</Button>
             ) : (
               <Button asChild size="sm"><Link to="/auth">Sign in</Link></Button>
             )}
           </div>
-          <button className="xl:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
+          <button className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
             {open ? <X /> : <Menu />}
           </button>
         </div>
       </div>
       {open && (
-        <div className="flex flex-col gap-1 border-t-2 border-ink px-4 py-3 xl:hidden">
+        <div className="flex flex-col gap-1 border-t-2 border-ink px-4 py-3 lg:hidden">
           {links}
           {user ? (
             <Button variant="outline" size="sm" onClick={signOut}>Sign out</Button>
