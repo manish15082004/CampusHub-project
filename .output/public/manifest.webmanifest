@@ -1,0 +1,15 @@
+{
+  "name": "GNIMS CampusHub",
+  "short_name": "GNIMS Hub",
+  "description": "Events, committees, activity hours and achievements at Guru Nanak Institute of Management Studies.",
+  "start_url": "/hours",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f1e3",
+  "theme_color": "#f7f1e3",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
+

@@ -1,0 +1,145 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* GNIMS palette taken from the college logo: maroon, navy and Khanda gold on cream paper. */
+
+@theme inline {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --shadow-pop: 4px 4px 0 0 var(--ink);
+  --shadow-pop-lg: 7px 7px 0 0 var(--ink);
+}
+
+:root {
+  --radius: 0.9rem;
+  --ink: oklch(0.2 0.06 268);
+  --paper: oklch(0.975 0.018 85);
+  --background: oklch(0.975 0.018 85);
+  --foreground: oklch(0.2 0.06 268);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.06 268);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.06 268);
+  --primary: oklch(0.43 0.16 25);
+  --primary-foreground: oklch(0.99 0.01 85);
+  --secondary: oklch(0.33 0.14 268);
+  --secondary-foreground: oklch(0.99 0.01 85);
+  --muted: oklch(0.93 0.025 85);
+  --muted-foreground: oklch(0.45 0.03 270);
+  --accent: oklch(0.83 0.15 80);
+  --accent-foreground: oklch(0.2 0.06 268);
+  --success: oklch(0.72 0.17 155);
+  --success-foreground: oklch(0.2 0.06 268);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.99 0.01 85);
+  --border: oklch(0.2 0.06 268);
+  --input: oklch(0.2 0.06 268);
+  --ring: oklch(0.33 0.14 268);
+  --chart-1: oklch(0.43 0.16 25);
+  --chart-2: oklch(0.33 0.14 268);
+  --chart-3: oklch(0.83 0.15 80);
+  --chart-4: oklch(0.72 0.17 155);
+  --chart-5: oklch(0.7 0.15 330);
+  --sidebar: oklch(0.975 0.018 85);
+  --sidebar-foreground: oklch(0.2 0.06 268);
+  --sidebar-primary: oklch(0.43 0.16 25);
+  --sidebar-primary-foreground: oklch(0.99 0.01 85);
+  --sidebar-accent: oklch(0.93 0.025 85);
+  --sidebar-accent-foreground: oklch(0.2 0.06 268);
+  --sidebar-border: oklch(0.2 0.06 268);
+  --sidebar-ring: oklch(0.33 0.14 268);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@utility pop-card {
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-pop);
+}
+
+@utility pop-lift {
+  transition: transform 150ms ease, box-shadow 150ms ease;
+  &:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-pop-lg);
+  }
+}
+
+@utility sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.1rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+@utility dot-grid {
+  background-image: radial-gradient(color-mix(in oklab, var(--ink) 18%, transparent) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}

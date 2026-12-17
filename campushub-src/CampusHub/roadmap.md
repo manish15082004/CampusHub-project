@@ -1,0 +1,11 @@
+# Roadmap
+- [x] Database: committee heads, committee applications, event registrations, notifications, audit log, leaderboard
+- [ ] Notification bell
+- [ ] Forgot/reset password, profile edit
+- [ ] Event registration + attendance + calendar view
+- [ ] Committee apply + head/faculty review
+- [ ] Leaderboard + badges
+- [ ] Admin: dept filter, CSV export, audit log, assign committee heads
+- [ ] Privacy & terms pages + footer
+- [ ] Bug check + security scan + publish
+- Blocked: bulk student import (needs admin account creation), real content/branding (needs user)

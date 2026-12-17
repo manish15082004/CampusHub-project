@@ -1,0 +1,30 @@
+CAMPUSHUB — REUSABLE BUILD PROMPT
+
+Build CampusHub (Centralized College Hub), a working college activity management app for students and faculty, with committee-head responsibilities scoped to their assigned committees.
+
+DESIGN
+Use a bold campus style: cream paper backgrounds, ink outlines, coral, yellow and cobalt accents, Bricolage Grotesque headings and Figtree body text. Keep all pages usable on phones and computers. Preserve the existing CampusHub design when continuing the supplied source.
+
+ACCOUNTS AND SECURITY
+Provide student sign-up and sign-in, password recovery, profile editing, and a separate faculty admin panel. The first signup becomes faculty; later signups become students. Require students to complete name, roll number, department, year and phone before entering the app. Store roles separately from editable profiles; enforce permissions in the backend, not just the interface. Keep uploaded files private and display them through expiring signed links. Do not embed credentials or invent real college contact details.
+
+CORE VOLUNTEER WORKFLOW
+Faculty opens a volunteer drive with an event, available slots and registration countdown. Students register before the deadline. Faculty selects volunteers. Selected students upload an event proof photo after completing their work. Faculty reviews the photo, approves or rejects it with feedback, and awards the actual hours completed. Approved hours automatically update the student's dashboard. Prevent duplicate hour crediting and enforce slot/deadline rules.
+
+STUDENT EXPERIENCE
+Provide an activity-hours dashboard with 60/120-hour targets, volunteer status and proof uploads, achievement/certificate submissions, review status, notifications, profile editing, leaderboard and badges. Include event registration/cancellation, calendar and timeline views, committee applications and membership status, and Hall of Fame.
+
+FACULTY AND COMMITTEE MANAGEMENT
+Faculty manages events, volunteer drives, student selection, private proof review, hour crediting, certificate verification, committees and Hall of Fame. Add attendance tracking, department filters, CSV reports, change history and committee-head assignment. Assigned committee heads review their own committee applications and relevant registrations; do not give them unrestricted faculty permissions.
+
+EVENTS AND SUPPORTING FEATURES
+Allow flyer uploads with authenticated server-side AI extraction of event details; require review before saving. Notify students when selected, credited hours, given a certificate decision or given a committee application decision. Add privacy and terms pages with footer links. Include Hall of Fame photos, installable-app support and calendar reminders where practical. For bulk student import, define a secure account-invitation/provisioning flow and ask for a suitable sample spreadsheet before importing real students.
+
+IMPLEMENTATION
+Use the supplied React, TypeScript, TanStack Start, Tailwind and Lovable Cloud architecture. Keep backend permissions, schema migrations and private storage consistent. Keep AI credentials and calls server-side. Use sample content clearly identified as demonstration content until the college supplies real branding and records.
+
+FINISH AND VERIFY
+Inspect the supplied code and roadmap before claiming anything is complete. Wire the notification bell, password recovery, profile, leaderboard/badges and legal footer into navigation. Finish faculty reporting, filters, audit history and head assignment. Test both student and faculty accounts, including register → select → upload photo → review → credit hours → dashboard readback. Test permissions, deadline/slot enforcement, duplicate-credit protection, uploads, password recovery and mobile layouts. Resolve build/runtime errors and security findings. Report any remaining blockers honestly; publish only after the user requests it.
+
+HANDOFF NOTE
+This prompt describes the intended complete product, not a guarantee that every feature exists in the accompanying prototype. The source is a work-in-progress snapshot; several features still need integration and authenticated end-to-end verification.
